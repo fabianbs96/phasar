@@ -66,3 +66,4 @@ void run()
 
 // RUN: %clang %s -S -emit-llvm -g -w -o %t
 // RUN: not --crash %phasar-cli --data-flow-analysis=ide-xtaint --module %t --analysis-config %config/double-free-config.json | FileCheck %s
+// CHECK: ===== IDEExtendedTaintAnalysis-Results =====
