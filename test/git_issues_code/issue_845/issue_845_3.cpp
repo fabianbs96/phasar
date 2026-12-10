@@ -70,5 +70,5 @@ void run()
 // This file is not integrated in the CMakeLists.txt; below run-commands compile it on-the-fly
 
 // RUN: %clang %s -S -emit-llvm -g -w -o %t
-// RUN: not --crash %phasar-cli --data-flow-analysis=ide-xtaint --module %t --analysis-config %config/double-free-config.json | FileCheck %s
+// RUN: not --crash %phasar-cli --data-flow-analysis=ide-xtaint --module %t --analysis-config %config/phasar-source-sink-function.json | FileCheck %s
 // CHECK: ===== IDEExtendedTaintAnalysis-Results =====
